@@ -1,0 +1,13 @@
+{
+	"schemaVersion": 1,
+	"id": "skyblockitems",
+	"version": "1",
+	"entrypoints": {
+		"client": ["SkyblockItems.SkyblockItems"],
+		"rei_client": ["SkyblockItems.Rei.SkyblockReiPlugin"]
+	},
+	"mixins": ["client.mixins.json"],
+	"depends": {
+		"roughlyenoughitems": ">=26.2.820"
+	}
+}

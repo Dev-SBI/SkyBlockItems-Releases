@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "SkyblockItems.Mixins",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["LevelRendererMixin", "KeyboardHandlerMixin", "EffectsInInventoryMixin", "Accessors.AbstractContainerScreenAccessor"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

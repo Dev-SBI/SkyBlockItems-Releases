@@ -1,0 +1,2410 @@
+{
+  "source": "https://hypixelskyblock.minecraft.wiki/w/NPCs",
+  "verified_on": "2026-11-21",
+  "npcs": {
+    "ADVENTURER_NPC": {
+      "name": "Combat Merchant",
+      "aliases": [
+        "Combat Merchant",
+        "Adventurer"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Thaumaturgist",
+      "positions": [
+        {
+          "x": -49.5,
+          "y": 69,
+          "z": -66.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Combat_Merchant"
+    },
+    "AGATHA_NPC": {
+      "name": "Agatha",
+      "aliases": [
+        "Agatha"
+      ],
+      "island_id": "foraging_2",
+      "island": "Moonglade Marsh",
+      "location": "Murkwater Loch",
+      "positions": [
+        {
+          "x": -648.5,
+          "y": 89,
+          "z": -3.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Agatha"
+    },
+    "AGNES_NPC": {
+      "name": "Agnes",
+      "aliases": [
+        "Agnes"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Village",
+      "positions": [
+        {
+          "x": 10,
+          "y": 75,
+          "z": 2
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Agnes"
+    },
+    "ALBERT_NPC": {
+      "name": "Albert",
+      "aliases": [
+        "Albert"
+      ],
+      "island_id": "foraging_2",
+      "island": "Moonglade Marsh",
+      "location": "Tangleburg",
+      "positions": [
+        {
+          "x": -592.5,
+          "y": 113,
+          "z": 8.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Albert"
+    },
+    "ALCHEMIST_NPC": {
+      "name": "Alchemist",
+      "aliases": [
+        "Alchemist"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Farm",
+      "positions": [
+        {
+          "x": 80.5,
+          "y": 72,
+          "z": -90.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Alchemist"
+    },
+    "ALCHEMIST_RIFT_NPC": {
+      "name": "Alchemist",
+      "aliases": [
+        "Alchemist"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "West Village",
+      "positions": [
+        {
+          "x": -49.5,
+          "y": 70,
+          "z": -65.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Alchemist_(Rift)"
+    },
+    "ALDA_NPC": {
+      "name": "Alda",
+      "aliases": [
+        "Alda"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Abiphones \u0026 Co.",
+      "positions": [
+        {
+          "x": 71,
+          "y": 80,
+          "z": -59
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Alda"
+    },
+    "AMELIA_NPC": {
+      "name": "Amelia",
+      "aliases": [
+        "Amelia"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Village",
+      "positions": [
+        {
+          "x": -15.5,
+          "y": 74,
+          "z": -68.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Amelia"
+    },
+    "AMAURY_NPC": {
+      "name": "Amaury",
+      "aliases": [
+        "Amaury"
+      ],
+      "island_id": "foraging_2",
+      "island": "Moonglade Marsh",
+      "location": "SwampCut Inc.",
+      "positions": [
+        {
+          "x": -578.5,
+          "y": 114,
+          "z": 2
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Amaury"
+    },
+    "ANITA_NPC": {
+      "name": "Anita",
+      "aliases": [
+        "Anita"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Farmhouse",
+      "positions": [
+        {
+          "x": 53.5,
+          "y": 73,
+          "z": -128.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Anita"
+    },
+    "AN_NPC": {
+      "name": "An",
+      "aliases": [
+        "An"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Dragontail",
+      "positions": [
+        {
+          "x": -621.5,
+          "y": 108,
+          "z": -741.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/An"
+    },
+    "ANT_NPC": {
+      "name": "Ant",
+      "aliases": [
+        "Ant"
+      ],
+      "island_id": "foraging_3",
+      "island": "Torrhus Canyon",
+      "location": "Ant\u0027s Cave",
+      "positions": [
+        {
+          "x": -615.5,
+          "y": 75,
+          "z": 208.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Ant_(NPC)"
+    },
+    "ARCHIE_NPC": {
+      "name": "Archie",
+      "aliases": [
+        "Archie"
+      ],
+      "island_id": "foraging_3",
+      "island": "Torrhus Canyon",
+      "location": "Critter Safari Entrance",
+      "positions": [
+        {
+          "x": -706.5,
+          "y": 108,
+          "z": 165.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Archie"
+    },
+    "ARGOFAY_BUGSHOPPER_RIFT_NPC": {
+      "name": "Argofay Bugshopper",
+      "aliases": [
+        "Argofay Bugshopper"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -95,
+          "y": 110,
+          "z": 95.281
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Bugshopper"
+    },
+    "ARGOFAY_BUGHUNTER_RIFT_NPC": {
+      "name": "Argofay Bughunter",
+      "aliases": [
+        "Argofay Bughunter"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -85,
+          "y": 108,
+          "z": 97
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Bughunter"
+    },
+    "ARGOFAY_SERIALBATHER_RIFT_NPC": {
+      "name": "Argofay Serialbather",
+      "aliases": [
+        "Argofay Serialbather"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -137.5,
+          "y": 119.312,
+          "z": 115.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Serialbather"
+    },
+    "ARGOFAY_THREEBROTHER_3_RIFT_NPC": {
+      "name": "Argofay Threebrother 3",
+      "aliases": [
+        "Argofay Threebrother 3",
+        "Argofay Threebrother"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -136,
+          "y": 75,
+          "z": 113.093
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Threebrother"
+    },
+    "ARGOFAY_THREEBROTHER_2_RIFT_NPC": {
+      "name": "Argofay Threebrother 2",
+      "aliases": [
+        "Argofay Threebrother 2",
+        "Argofay Threebrother"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -98.5,
+          "y": 76.343,
+          "z": 153.937
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Threebrother"
+    },
+    "ARGOFAY_THREEBROTHER_1_RIFT_NPC": {
+      "name": "Argofay Threebrother 1",
+      "aliases": [
+        "Argofay Threebrother 1",
+        "Argofay Threebrother"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -92.812,
+          "y": 76,
+          "z": 108.687
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Threebrother"
+    },
+    "ARGOFAY_TRAFFICKER_4_RIFT_NPC": {
+      "name": "Argofay Trafficker 4",
+      "aliases": [
+        "Argofay Trafficker 4",
+        "Argofay Trafficker"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -150.7,
+          "y": 112,
+          "z": 114.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Trafficker"
+    },
+    "ARGOFAY_TRAFFICKER_3_RIFT_NPC": {
+      "name": "Argofay Trafficker 3",
+      "aliases": [
+        "Argofay Trafficker 3",
+        "Argofay Trafficker"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -137.6,
+          "y": 97,
+          "z": 112.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Trafficker"
+    },
+    "ARGOFAY_TRAFFICKER_2_RIFT_NPC": {
+      "name": "Argofay Trafficker 2",
+      "aliases": [
+        "Argofay Trafficker 2",
+        "Argofay Trafficker"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -136.4,
+          "y": 88,
+          "z": 114
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Trafficker"
+    },
+    "ARGOFAY_TRAFFICKER_1_RIFT_NPC": {
+      "name": "Argofay Trafficker 1",
+      "aliases": [
+        "Argofay Trafficker 1",
+        "Argofay Trafficker"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Wyld Woods",
+      "positions": [
+        {
+          "x": -91.5,
+          "y": 90,
+          "z": 106.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Argofay_Trafficker"
+    },
+    "BAKER_NPC": {
+      "name": "Baker",
+      "aliases": [
+        "Baker"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Village",
+      "positions": [
+        {
+          "x": -37.5,
+          "y": 69,
+          "z": 16.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Baker"
+    },
+    "BARBARIAN_EMISSARY_NPC": {
+      "name": "Barbarian Emissary",
+      "aliases": [
+        "Barbarian Emissary"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Dragontail",
+      "positions": [
+        {
+          "x": -580.5,
+          "y": 99,
+          "z": -710.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Barbarian_Emissary"
+    },
+    "BARTENDER_NPC": {
+      "name": "Bartender",
+      "aliases": [
+        "Bartender"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Tavern",
+      "positions": [
+        {
+          "x": -83.5,
+          "y": 74,
+          "z": -135.5
+        },
+        {
+          "x": -40.5,
+          "y": 69,
+          "z": -72.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Bartender"
+    },
+    "BEA_NPC": {
+      "name": "Bea",
+      "aliases": [
+        "Bea"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Pet Care",
+      "positions": [
+        {
+          "x": 11.5,
+          "y": 72,
+          "z": -58.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Bea"
+    },
+    "BINGO_NPC": {
+      "name": "Bingo",
+      "aliases": [
+        "Bingo"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Village",
+      "positions": [
+        {
+          "x": 3.5,
+          "y": 78,
+          "z": 4.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Bingo_(NPC)"
+    },
+    "BRYNMOR_NPC": {
+      "name": "Brynmor",
+      "aliases": [
+        "Brynmor"
+      ],
+      "island_id": "mining_3",
+      "island": "Dwarven Mines",
+      "location": "Dwarven Tavern",
+      "positions": [
+        {
+          "x": 32,
+          "y": 202,
+          "z": -154.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Brynmor"
+    },
+    "BUBU_NPC": {
+      "name": "Bubu",
+      "aliases": [
+        "Bubu"
+      ],
+      "island_id": "mining_3",
+      "island": "Dwarven Mines",
+      "location": "Dwarven Village",
+      "positions": [
+        {
+          "x": -10.5,
+          "y": 201,
+          "z": -103.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Bubu"
+    },
+    "BULVAR_NPC": {
+      "name": "Bulvar",
+      "aliases": [
+        "Bulvar"
+      ],
+      "island_id": "mining_3",
+      "island": "Dwarven Mines",
+      "location": "Dwarven Village",
+      "positions": [
+        {
+          "x": -15.5,
+          "y": 201,
+          "z": -98.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Bulvar"
+    },
+    "CARPENTER_NPC": {
+      "name": "Carpenter",
+      "aliases": [
+        "Carpenter"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Foraging Camp",
+      "positions": [
+        {
+          "x": -137.5,
+          "y": 74,
+          "z": -41.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Carpenter"
+    },
+    "CHIPPER_MCPICKAXE_RIFT_NPC": {
+      "name": "Chipper McPickaxe",
+      "aliases": [
+        "Chipper McPickaxe"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "The Mountaintop",
+      "positions": [
+        {
+          "x": 17,
+          "y": 101,
+          "z": 27.0535
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Chipper_McPickaxe"
+    },
+    "CHUNK_NPC": {
+      "name": "Chunk",
+      "aliases": [
+        "Chunk"
+      ],
+      "island_id": "crystal_hollows",
+      "island": "Crystal Hollows",
+      "location": "Precursor Remnants",
+      "positions": [
+        {
+          "x": 797.5,
+          "y": 128.5,
+          "z": 708.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Chunk"
+    },
+    "CRYPTOSIS_RIFT_NPC": {
+      "name": "Cryptosis",
+      "aliases": [
+        "Cryptosis"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Village Plaza",
+      "positions": [
+        {
+          "x": 27.5,
+          "y": 71,
+          "z": -77
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Cryptosis"
+    },
+    "DAVID_HUNTERBOROUGH_NPC": {
+      "name": "David Hunterborough",
+      "aliases": [
+        "David Hunterborough"
+      ],
+      "island_id": "foraging_2",
+      "island": "Moonglade Marsh",
+      "location": "Tangleburg",
+      "positions": [
+        {
+          "x": -593.5,
+          "y": 114,
+          "z": -13.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/David_Hunterborough"
+    },
+    "DESPERATE_ENGINEER_NPC": {
+      "name": "Desperate Engineer",
+      "aliases": [
+        "Desperate Engineer"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "The Wasteland",
+      "positions": [
+        {
+          "x": -289.5,
+          "y": 127,
+          "z": -982.7
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Desperate_Engineer"
+    },
+    "DOUG_NPC": {
+      "name": "Doug",
+      "aliases": [
+        "Doug"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Carnival",
+      "positions": [
+        {
+          "x": -78.5,
+          "y": 70.5,
+          "z": 22.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Doug"
+    },
+    "DRAKUU_NPC": {
+      "name": "Drakuu",
+      "aliases": [
+        "Drakuu"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "The Wasteland",
+      "positions": [
+        {
+          "x": -324.5,
+          "y": 191,
+          "z": -1015.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Drakuu"
+    },
+    "DUNCAN_NPC": {
+      "name": "Duncan",
+      "aliases": [
+        "Duncan"
+      ],
+      "island_id": "dungeon",
+      "island": "Dungeon",
+      "location": "The Catacombs",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Duncan",
+      "note": "No fixed coordinates are supplied by the wiki; the NPC location varies."
+    },
+    "EINARY_NPC": {
+      "name": "Einary",
+      "aliases": [
+        "Einary"
+      ],
+      "island_id": "winter",
+      "island": "Jerry\u0027s Workshop",
+      "location": "Jerry\u0027s Workshop",
+      "positions": [
+        {
+          "x": -16.5,
+          "y": 76,
+          "z": 63.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Einary"
+    },
+    "ELIZABETH_NPC": {
+      "name": "Elizabeth",
+      "aliases": [
+        "Elizabeth"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Community Center",
+      "positions": [
+        {
+          "x": -6.25,
+          "y": 79,
+          "z": 19.25
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Elizabeth"
+    },
+    "EZEKIEL_NPC": {
+      "name": "Ezekiel",
+      "aliases": [
+        "Ezekiel"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Scarleton",
+      "positions": [
+        {
+          "x": -27.5,
+          "y": 107,
+          "z": -770.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Ezekiel"
+    },
+    "FAIRYLOSOPHER_NPC": {
+      "name": "Fairylosopher",
+      "aliases": [
+        "Fairylosopher"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Fairylosophy Tower",
+      "positions": [
+        {
+          "x": 256,
+          "y": 130,
+          "z": 75.5
+        },
+        {
+          "x": 256.5,
+          "y": 123,
+          "z": 84.5
+        },
+        {
+          "x": 250.5,
+          "y": 123,
+          "z": 85.5
+        },
+        {
+          "x": 256.5,
+          "y": 123,
+          "z": 87.5
+        },
+        {
+          "x": 250.5,
+          "y": 123,
+          "z": 88.5
+        },
+        {
+          "x": 253.5,
+          "y": 123,
+          "z": 90.5
+        },
+        {
+          "x": 252,
+          "y": 106,
+          "z": 76.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Fairylosopher"
+    },
+    "FANN_NPC": {
+      "name": "Fann",
+      "aliases": [
+        "Fann"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Pet Care",
+      "positions": [
+        {
+          "x": 9.5,
+          "y": 73,
+          "z": -62.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Fann"
+    },
+    "FARM_MERCHANT_NPC": {
+      "name": "Farm Merchant",
+      "aliases": [
+        "Farm Merchant"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Farm",
+      "positions": [
+        {
+          "x": 63.5,
+          "y": 72,
+          "z": -113.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Farm_Merchant"
+    },
+    "FEAR_MONGERER_NPC": {
+      "name": "Fear Mongerer",
+      "aliases": [
+        "Fear Mongerer"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Village",
+      "positions": [
+        {
+          "x": -32.5,
+          "y": 69,
+          "z": 6.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Fear_Mongerer"
+    },
+    "FEAST_BAKER_SCOTT_NPC": {
+      "name": "Feast Baker Scott",
+      "aliases": [
+        "Feast Baker Scott"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Communal Stew",
+      "positions": [
+        {
+          "x": 77.5,
+          "y": 72,
+          "z": -83.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Feast_Baker_Scott"
+    },
+    "FINPLEX_RIFT_NPC": {
+      "name": "Finplex",
+      "aliases": [
+        "Finplex"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "West Village",
+      "positions": [
+        {
+          "x": -57.5,
+          "y": 68,
+          "z": -82.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Finplex"
+    },
+    "FISHING_MERCHANT_NPC": {
+      "name": "Fishing Merchant",
+      "aliases": [
+        "Fishing Merchant"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Fishing Outpost",
+      "positions": [
+        {
+          "x": 112.5,
+          "y": 71,
+          "z": -44.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Merchant"
+    },
+    "FROZEN_ALEX_NPC": {
+      "name": "Frozen Alex",
+      "aliases": [
+        "Frozen Alex"
+      ],
+      "island_id": "winter",
+      "island": "Jerry\u0027s Workshop",
+      "location": "Jerry Pond",
+      "positions": [
+        {
+          "x": -43,
+          "y": 84,
+          "z": -1
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Frozen_Alex"
+    },
+    "GEMMA_NPC": {
+      "name": "Gemma",
+      "aliases": [
+        "Gemma"
+      ],
+      "island_id": "crystal_hollows",
+      "island": "Crystal Hollows",
+      "location": "Crystal Nucleus",
+      "positions": [
+        {
+          "x": 475.5,
+          "y": 106,
+          "z": 513.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Gemma"
+    },
+    "GOLDEN_DRAGON_EGG_NPC": {
+      "name": "Golden Dragon",
+      "aliases": [
+        "Golden Dragon Egg",
+        "Golden Dragon"
+      ],
+      "island_id": "crystal_hollows",
+      "island": "Crystal Hollows",
+      "location": "Dragon\u0027s Lair",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Golden_Dragon",
+      "note": "No fixed coordinates are supplied by the wiki; the NPC location varies."
+    },
+    "GOLD_FORGER_NPC": {
+      "name": "Gold Forger",
+      "aliases": [
+        "Gold Forger"
+      ],
+      "island_id": "mining_1",
+      "island": "Gold Mine",
+      "location": "Gold Mine",
+      "positions": [
+        {
+          "x": -27.5,
+          "y": 74,
+          "z": -294.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Gold_Forger"
+    },
+    "GREGORY_NPC": {
+      "name": "Gregory",
+      "aliases": [
+        "Gregory"
+      ],
+      "island_id": "combat_3",
+      "island": "The End",
+      "location": "Dragon\u0027s Nest",
+      "positions": [
+        {
+          "x": -607.5,
+          "y": 22,
+          "z": -284.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Gregory"
+    },
+    "GROG_NPC": {
+      "name": "Grog",
+      "aliases": [
+        "Grog"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Dragontail",
+      "positions": [
+        {
+          "x": -663.5,
+          "y": 107,
+          "z": -736.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Grog"
+    },
+    "GRUMBLEFOOT_NPC": {
+      "name": "Grumblefoot",
+      "aliases": [
+        "Grumblefoot"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Wizard Tower",
+      "positions": [
+        {
+          "x": 44,
+          "y": 113,
+          "z": 99.6
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Grumblefoot"
+    },
+    "HILDA_NPC": {
+      "name": "Hilda",
+      "aliases": [
+        "Hilda"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Scarleton Minion Shop",
+      "positions": [
+        {
+          "x": -46.5,
+          "y": 107,
+          "z": -779.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Hilda"
+    },
+    "HUSBANDRY_MERCHANT_NPC": {
+      "name": "Husbandry Merchant",
+      "aliases": [
+        "Husbandry Merchant"
+      ],
+      "island_id": "farming_1",
+      "island": "The Farming Islands",
+      "location": "The Barn",
+      "positions": [
+        {
+          "x": 116.5,
+          "y": 73,
+          "z": -255.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Husbandry_Merchant"
+    },
+    "IRON_FORGER_NPC": {
+      "name": "Iron Forger",
+      "aliases": [
+        "Iron Forger"
+      ],
+      "island_id": "mining_1",
+      "island": "Gold Mine",
+      "location": "Gold Mine",
+      "positions": [
+        {
+          "x": -1.5,
+          "y": 75,
+          "z": -307.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Iron_Forger"
+    },
+    "JAX_NPC": {
+      "name": "Jax",
+      "aliases": [
+        "Jax"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Archery Range",
+      "positions": [
+        {
+          "x": -40.5,
+          "y": 69,
+          "z": -92.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Jax"
+    },
+    "JAKE_NPC": {
+      "name": "Jake",
+      "aliases": [
+        "Jake"
+      ],
+      "island_id": "farming_1",
+      "island": "The Farming Islands",
+      "location": "Jake\u0027s House",
+      "positions": [
+        {
+          "x": 245.5,
+          "y": 95,
+          "z": -344.5
+        },
+        {
+          "x": 204,
+          "y": 14,
+          "z": -497
+        },
+        {
+          "x": 171.5,
+          "y": 27,
+          "z": -491.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Jake"
+    },
+    "JADE_DRAGON_NPC": {
+      "name": "Jade Dragon",
+      "aliases": [
+        "Jade Dragon"
+      ],
+      "island_id": "foraging_2",
+      "island": "Moonglade Marsh",
+      "location": "Dragon\u0027s Lair",
+      "positions": [
+        {
+          "x": -640,
+          "y": 7,
+          "z": -22
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Jade_Dragon"
+    },
+    "JOYFUL_VIKING_NPC": {
+      "name": "Melancholic Viking",
+      "aliases": [
+        "Joyful Viking",
+        "Melancholic Viking"
+      ],
+      "island_id": "foraging_1",
+      "island": "The Park",
+      "location": "Viking Longhouse",
+      "positions": [
+        {
+          "x": -335.5,
+          "y": 92.5,
+          "z": 73.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Melancholic_Viking"
+    },
+    "JUNKER_JOEL_NPC": {
+      "name": "Junker Joel",
+      "aliases": [
+        "Junker Joel"
+      ],
+      "island_id": "fishing_1",
+      "island": "Backwater Bayou",
+      "location": "Backwater Bayou",
+      "positions": [
+        {
+          "x": 6.5,
+          "y": 72,
+          "z": 4.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Junker_Joel"
+    },
+    "KAT_RIFT_NPC": {
+      "name": "Kat",
+      "aliases": [
+        "Kat"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Infested House",
+      "positions": [
+        {
+          "x": -34.5,
+          "y": 70,
+          "z": -90.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Kat_(Rift)"
+    },
+    "KAY_RIFT_NPC": {
+      "name": "Kay",
+      "aliases": [
+        "Kay"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Lagoon Hut",
+      "positions": [
+        {
+          "x": -191,
+          "y": 68,
+          "z": 58.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Kay"
+    },
+    "KIARA_NPC": {
+      "name": "Kiara",
+      "aliases": [
+        "Kiara"
+      ],
+      "island_id": "foraging_2",
+      "island": "Moonglade Marsh",
+      "location": "North Reaches",
+      "positions": [
+        {
+          "x": -654,
+          "y": 113,
+          "z": -70
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Kiara"
+    },
+    "LIBRARIAN_NPC": {
+      "name": "Librarian",
+      "aliases": [
+        "Librarian"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Library",
+      "positions": [
+        {
+          "x": -68.5,
+          "y": 70,
+          "z": -79.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Librarian"
+    },
+    "LIZ_NPC": {
+      "name": "Liz",
+      "aliases": [
+        "Liz"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Trade Center",
+      "positions": [
+        {
+          "x": -35.5,
+          "y": 70,
+          "z": -77.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Liz"
+    },
+    "LONELY_PHILOSOPHER_NPC": {
+      "name": "Lonely Philosopher",
+      "aliases": [
+        "Lonely Philosopher"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Ruins",
+      "positions": [
+        {
+          "x": -250.75,
+          "y": 130,
+          "z": 41.1875
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Lonely_Philosopher"
+    },
+    "LOTUS_EATER_NPC": {
+      "name": "The Lotus Eater",
+      "aliases": [
+        "The Lotus Eater"
+      ],
+      "island_id": "lotus_atoll",
+      "island": "Lotus Atoll",
+      "location": "Lotus Eater\u0027s Cave",
+      "positions": [
+        {
+          "x": 99.5,
+          "y": 68,
+          "z": -5.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Lotus_Eater"
+    },
+    "LUCIUS_NPC": {
+      "name": "Lucius",
+      "aliases": [
+        "Lucius"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Wilderness",
+      "positions": [
+        {
+          "x": 125,
+          "y": 73,
+          "z": 165
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Lucius"
+    },
+    "LUDLETH_NPC": {
+      "name": "Ludleth",
+      "aliases": [
+        "Ludleth"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Farm",
+      "positions": [
+        {
+          "x": 81.5,
+          "y": 59,
+          "z": -112.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Ludleth"
+    },
+    "LUKAS_THE_AQUARIST_NPC": {
+      "name": "Lukas the Aquarist",
+      "aliases": [
+        "Lukas the Aquarist"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Village",
+      "positions": [
+        {
+          "x": 16.5,
+          "y": 71,
+          "z": -8.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Lukas_the_Aquarist"
+    },
+    "LUMBER_MERCHANT_NPC": {
+      "name": "Lumber Merchant",
+      "aliases": [
+        "Lumber Merchant"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Foraging Camp",
+      "positions": [
+        {
+          "x": -125,
+          "y": 73,
+          "z": -42.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Lumber_Merchant"
+    },
+    "LUMINA_NPC": {
+      "name": "Lumina",
+      "aliases": [
+        "Lumina"
+      ],
+      "island_id": "mining_3",
+      "island": "Dwarven Mines",
+      "location": "Dwarven Mines",
+      "positions": [
+        {
+          "x": 77.5,
+          "y": 199,
+          "z": -110.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Lumina"
+    },
+    "LYS_NPC": {
+      "name": "Lys",
+      "aliases": [
+        "Lys"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Scarleton",
+      "positions": [
+        {
+          "x": -108.5,
+          "y": 99,
+          "z": -803.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Lys"
+    },
+    "MADAME_ELEANOR_Q_GOLDSWORTH_X_RIFT_NPC": {
+      "name": "Madame Eleanor Q. Goldsworth X",
+      "aliases": [
+        "Madame Eleanor Q. Goldsworth X"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "The Mountaintop",
+      "positions": [
+        {
+          "x": 23.5,
+          "y": 154.12,
+          "z": 43
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Madame_Eleanor_Q._Goldsworth_X"
+    },
+    "MAD_REDSTONE_ENGINEER_NPC": {
+      "name": "Mad Redstone Engineer",
+      "aliases": [
+        "Mad Redstone Engineer"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Builder\u0027s House",
+      "positions": [
+        {
+          "x": -8.5,
+          "y": 71,
+          "z": -55.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Mad_Redstone_Engineer"
+    },
+    "MAGE_EMISSARY_NPC": {
+      "name": "Mage Emissary",
+      "aliases": [
+        "Mage Emissary"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Scarleton",
+      "positions": [
+        {
+          "x": -131.5,
+          "y": 89,
+          "z": -722.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Mage_Emissary"
+    },
+    "MALIK_NPC": {
+      "name": "Malik",
+      "aliases": [
+        "Malik"
+      ],
+      "island_id": "dungeon_hub",
+      "island": "Dungeon Hub",
+      "location": "Dungeon Hub",
+      "positions": [
+        {
+          "x": -49.5,
+          "y": 119,
+          "z": 10.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Malik"
+    },
+    "MARTHOS_NPC": {
+      "name": "Marthos",
+      "aliases": [
+        "Marthos"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Minion Shop",
+      "positions": [
+        {
+          "x": -644.5,
+          "y": 101,
+          "z": -825.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Marthos"
+    },
+    "MASTER_TACTICIAN_NPC": {
+      "name": "Master Tactician Funk",
+      "aliases": [
+        "Master Tactician",
+        "Master Tactician Funk"
+      ],
+      "island_id": "foraging_1",
+      "island": "The Park",
+      "location": "Savanna Woodland",
+      "positions": [
+        {
+          "x": -452.5,
+          "y": 110,
+          "z": 29.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Master_Tactician_Funk"
+    },
+    "MASTER_TACTICIAN_FINK_RIFT_NPC": {
+      "name": "Master Tactician Fink",
+      "aliases": [
+        "Master Tactician Fink"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Around Colosseum",
+      "positions": [
+        {
+          "x": -191.93,
+          "y": 72,
+          "z": -57
+        },
+        {
+          "x": -30.06,
+          "y": 64,
+          "z": -44.406
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Master_Tactician_Fink"
+    },
+    "MAXIM_NPC": {
+      "name": "Maxim",
+      "aliases": [
+        "Maxim"
+      ],
+      "island_id": "foraging_3",
+      "island": "Torrhus Canyon",
+      "location": "Torrhus Heights",
+      "positions": [
+        {
+          "x": -574.5,
+          "y": 153,
+          "z": 248.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Maxim"
+    },
+    "MINE_MERCHANT_NPC": {
+      "name": "Mining Merchant",
+      "aliases": [
+        "Mine Merchant",
+        "Mining Merchant"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Mining District",
+      "positions": [
+        {
+          "x": 14.5,
+          "y": 63,
+          "z": -114
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Mining_Merchant"
+    },
+    "MIRIA_NPC": {
+      "name": "Miria",
+      "aliases": [
+        "Miria"
+      ],
+      "island_id": "foraging_3",
+      "island": "Torrhus Canyon",
+      "location": "Miria\u0027s Hut",
+      "positions": [
+        {
+          "x": -654.5,
+          "y": 98,
+          "z": 220.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Miria"
+    },
+    "MOBY_NPC": {
+      "name": "Moby",
+      "aliases": [
+        "Moby"
+      ],
+      "island_id": "farming_1",
+      "island": "The Farming Islands",
+      "location": "Glowing Mushroom Cave",
+      "positions": [
+        {
+          "x": 206,
+          "y": 43,
+          "z": -500
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Moby"
+    },
+    "NEMO_NPC": {
+      "name": "Nemo",
+      "aliases": [
+        "Nemo"
+      ],
+      "island_id": "foraging_2",
+      "island": "Moonglade Marsh",
+      "location": "Murkwater Shallows",
+      "positions": [
+        {
+          "x": -619.5,
+          "y": 87,
+          "z": -6.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Nemo"
+    },
+    "ODAWA_NPC": {
+      "name": "Odawa",
+      "aliases": [
+        "Odawa"
+      ],
+      "island_id": "crystal_hollows",
+      "island": "Crystal Hollows",
+      "location": "Jungle",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Odawa",
+      "note": "No fixed coordinates are supplied by the wiki; the NPC location varies."
+    },
+    "ODGER_NPC": {
+      "name": "Odger",
+      "aliases": [
+        "Odger"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Odger\u0027s Hut",
+      "positions": [
+        {
+          "x": -373.5,
+          "y": 207,
+          "z": -810.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Odger"
+    },
+    "OLD_ELECTION_BOX_RIFT_NPC": {
+      "name": "Old Election Box",
+      "aliases": ["Old Election Box"],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Barry HQ",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Barry_HQ",
+      "note": "The wiki identifies Barry HQ but does not give coordinates for the box itself."
+    },
+    "OLD_SHAMAN_NYKO_NPC": {
+      "name": "Old Shaman Nyko",
+      "aliases": [
+        "Old Shaman Nyko"
+      ],
+      "island_id": "foraging_1",
+      "island": "The Park",
+      "location": "Howling Cave",
+      "positions": [
+        {
+          "x": -370.5,
+          "y": 84,
+          "z": -64.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Old_Shaman_Nyko"
+    },
+    "OPHELIA_NPC": {
+      "name": "Ophelia",
+      "aliases": [
+        "Ophelia"
+      ],
+      "island_id": "dungeon_hub",
+      "island": "Dungeon Hub",
+      "location": "Dungeon Hub",
+      "positions": [
+        {
+          "x": -49.5,
+          "y": 119,
+          "z": -9.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Ophelia"
+    },
+    "ORINGO_NPC": {
+      "name": "Oringo",
+      "aliases": [
+        "Oringo"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Village",
+      "positions": [
+        {
+          "x": -34.5,
+          "y": 69,
+          "z": 5.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Oringo"
+    },
+    "PEARL_DEALER_NPC": {
+      "name": "Pearl Dealer",
+      "aliases": [
+        "Pearl Dealer"
+      ],
+      "island_id": "combat_3",
+      "island": "The End",
+      "location": "The End",
+      "positions": [
+        {
+          "x": -504.5,
+          "y": 101,
+          "z": -284.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Pearl_Dealer"
+    },
+    "PAT_NPC": {
+      "name": "Pat",
+      "aliases": [
+        "Pat"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Graveyard",
+      "positions": [
+        {
+          "x": -87.5,
+          "y": 73,
+          "z": -94.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Pat"
+    },
+    "PESTHUNTER_PHILLIP_NPC": {
+      "name": "Pesthunter Phillip",
+      "aliases": ["Pesthunter Phillip"],
+      "island_id": "garden",
+      "island": "The Garden",
+      "location": "The Garden",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Pesthunter_Phillip",
+      "note": "The wiki does not provide a fixed position."
+    },
+    "PIG_SHOP_NPC": {
+      "name": "Piggy",
+      "aliases": [
+        "Pig Shop",
+        "Piggy"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Village",
+      "positions": [
+        {
+          "x": 15.5,
+          "y": 71,
+          "z": -8.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Piggy"
+    },
+    "PLUMBER_JOE_NPC": {
+      "name": "Plumber Joe",
+      "aliases": [
+        "Plumber Joe"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Fishing Outpost",
+      "positions": [
+        {
+          "x": 123.5,
+          "y": 74,
+          "z": -38.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Plumber_Joe"
+    },
+    "PLUMBER_JOE_RIFT_NPC": {
+      "name": "Plumber Joe",
+      "aliases": [
+        "Plumber Joe"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "West Village",
+      "positions": [
+        {
+          "x": -62,
+          "y": 70,
+          "z": -78
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Plumber_Joe_(Rift)"
+    },
+    "RESEARCHER_BERYL_NPC": {
+      "name": "Researcher Beryl",
+      "aliases": [
+        "Researcher Beryl"
+      ],
+      "island_id": "mining_3",
+      "island": "Dwarven Mines",
+      "location": "Fossil Research Center",
+      "positions": [
+        {
+          "x": 35.5,
+          "y": 128,
+          "z": 236
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Researcher_Beryl"
+    },
+    "RESEARCHER_RIBERY_NPC": {
+      "name": "Researcher Ribery",
+      "aliases": [
+        "Researcher Ribery"
+      ],
+      "island_id": "lotus_atoll",
+      "island": "Lotus Atoll",
+      "location": "Lotus Atoll",
+      "positions": [
+        {
+          "x": -11.5,
+          "y": 71,
+          "z": -6.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Researcher_Ribery"
+    },
+    "ROGER_RIFT_NPC": {
+      "name": "Roger",
+      "aliases": [
+        "Roger"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Village Plaza",
+      "positions": [
+        {
+          "x": -2.5,
+          "y": 70,
+          "z": -43.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Roger"
+    },
+    "ROSEMARY_NPC": {
+      "name": "Rosemary",
+      "aliases": [
+        "Rosemary"
+      ],
+      "island_id": "foraging_2",
+      "island": "Moonglade Marsh",
+      "location": "Murkwater Outpost",
+      "positions": [
+        {
+          "x": -703.5,
+          "y": 162,
+          "z": 3.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Rosemary"
+    },
+    "ROSETTA_NPC": {
+      "name": "Rosetta",
+      "aliases": [
+        "Rosetta"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Combat Settlement",
+      "positions": [
+        {
+          "x": -53.5,
+          "y": 69,
+          "z": -88.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Rosetta"
+    },
+    "ROY_RIFT_NPC": {
+      "name": "Roy",
+      "aliases": [
+        "Roy"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Lagoon Hut",
+      "positions": [
+        {
+          "x": -204.5,
+          "y": 75,
+          "z": 49
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Roy"
+    },
+    "SANGER_NPC": {
+      "name": "Sanger",
+      "aliases": [
+        "Sanger"
+      ],
+      "island_id": "foraging_3",
+      "island": "Torrhus Canyon",
+      "location": "Torrhus Canyon",
+      "positions": [
+        {
+          "x": -632.5,
+          "y": 94,
+          "z": 160.5
+        },
+        {
+          "x": -746.5,
+          "y": 93,
+          "z": 261.5
+        },
+        {
+          "x": -526.5,
+          "y": 97,
+          "z": 218.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Sanger"
+    },
+    "SAWYER_NPC": {
+      "name": "Sawyer",
+      "aliases": [
+        "Sawyer"
+      ],
+      "island_id": "foraging_2",
+      "island": "Moonglade Marsh",
+      "location": "South Reaches",
+      "positions": [
+        {
+          "x": -691.5,
+          "y": 121,
+          "z": 81.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Sawyer"
+    },
+    "SCOOP_NPC": {
+      "name": "Scoop",
+      "aliases": [
+        "Scoop"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Mountain",
+      "positions": [
+        {
+          "x": -53.5,
+          "y": 169,
+          "z": 70.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Scoop"
+    },
+    "SEYMOUR_RIFT_NPC": {
+      "name": "Seymour",
+      "aliases": [
+        "Seymour"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Taylor\u0027s",
+      "positions": [
+        {
+          "x": -27,
+          "y": 71,
+          "z": -44.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Seymour_(Rift)"
+    },
+    "SEYMOUR_NPC": {
+      "name": "Seymour",
+      "aliases": [
+        "Seymour"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Fashion Shop",
+      "positions": [
+        {
+          "x": 29,
+          "y": 66,
+          "z": -40
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Seymour"
+    },
+    "SERAPHINE_RIFT_NPC": {
+      "name": "Detransfigured Seraphine",
+      "aliases": [
+        "Seraphine",
+        "Detransfigured Seraphine"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Barry Center",
+      "positions": [
+        {
+          "x": -16.5,
+          "y": 71,
+          "z": -101
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Detransfigured_Seraphine"
+    },
+    "SHAGGY_NPC": {
+      "name": "Shaggy",
+      "aliases": [
+        "Shaggy"
+      ],
+      "island_id": "combat_1",
+      "island": "Spider\u0027s Den",
+      "location": "Grandma\u0027s House",
+      "positions": [
+        {
+          "x": -278.5,
+          "y": 121,
+          "z": -182.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Shaggy"
+    },
+    "SHERRY_NPC": {
+      "name": "Sherry",
+      "aliases": [
+        "Sherry"
+      ],
+      "island_id": "winter",
+      "island": "Jerry\u0027s Workshop",
+      "location": "Sherry\u0027s Showroom",
+      "positions": [
+        {
+          "x": 6.5,
+          "y": 76,
+          "z": 95.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Sherry"
+    },
+    "SHIFTY_NPC": {
+      "name": "Shifty",
+      "aliases": [
+        "Shifty"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Wilderness",
+      "positions": [
+        {
+          "x": 114.5,
+          "y": 73,
+          "z": 175
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Shifty"
+    },
+    "SHIFTED_RIFT_NPC": {
+      "name": "Shifted",
+      "aliases": [
+        "Shifted"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Shifted Tavern",
+      "positions": [
+        {
+          "x": -120.5,
+          "y": 73,
+          "z": 174.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Shifted"
+    },
+    "SKYMART_NPC": {
+      "name": "SkyMart",
+      "aliases": ["SkyMart"],
+      "island_id": "garden",
+      "island": "The Garden",
+      "location": "The Desk",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/The_Garden#SkyMart",
+      "note": "Accessed through the Garden Desk or /desk, rather than a fixed NPC."
+    },
+    "SMITHMONGER_NPC": {
+      "name": "Smithmonger",
+      "aliases": [
+        "Smithmonger"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Blacksmith",
+      "positions": [
+        {
+          "x": 15.5,
+          "y": 63,
+          "z": -135.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Smithmonger"
+    },
+    "SPIDER_TAMER_NPC": {
+      "name": "Spider Tamer",
+      "aliases": [
+        "Spider Tamer"
+      ],
+      "island_id": "combat_1",
+      "island": "Spider\u0027s Den",
+      "location": "Arachne\u0027s Sanctuary",
+      "positions": [
+        {
+          "x": -298.5,
+          "y": 62,
+          "z": -194.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Spider_Tamer"
+    },
+    "SUN_GECKO_ESSENCE_SHOP_NPC": {
+      "name": "Oruo The Almighty",
+      "aliases": [
+        "Sun Gecko Essence Shop",
+        "Oruo The Almighty"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Continuum",
+      "positions": [
+        {
+          "x": 38,
+          "y": 89,
+          "z": 20
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Oruo_The_Almighty"
+    },
+    "TALBOT_NPC": {
+      "name": "Talbot",
+      "aliases": [
+        "Talbot"
+      ],
+      "island_id": "farming_1",
+      "island": "The Farming Islands",
+      "location": "Trapper\u0027s Den",
+      "positions": [
+        {
+          "x": 285.5,
+          "y": 104,
+          "z": -548.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Talbot"
+    },
+    "TERRY_NPC": {
+      "name": "Terry",
+      "aliases": [
+        "Terry"
+      ],
+      "island_id": "winter",
+      "island": "Jerry\u0027s Workshop",
+      "location": "Terry\u0027s Shack",
+      "positions": [
+        {
+          "x": -92.5,
+          "y": 78,
+          "z": 25.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Terry"
+    },
+    "TOMIOKA_NPC": {
+      "name": "Tomioka",
+      "aliases": [
+        "Tomioka"
+      ],
+      "island_id": "dungeon",
+      "island": "Dungeon",
+      "location": "The Catacombs",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Tomioka",
+      "note": "No fixed coordinates are supplied by the wiki; the NPC location varies."
+    },
+    "TONY_SHOP_NPC": {
+      "name": "Tony",
+      "aliases": [
+        "Tony"
+      ],
+      "island_id": "farming_1",
+      "island": "The Farming Islands",
+      "location": "Trapper\u0027s Den",
+      "positions": [
+        {
+          "x": 278.5,
+          "y": 104,
+          "z": -544.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Tony"
+    },
+    "TRINITY_NPC": {
+      "name": "Trinity",
+      "aliases": [
+        "Trinity"
+      ],
+      "island_id": "dungeon",
+      "island": "Dungeon",
+      "location": "The Catacombs",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Trinity",
+      "note": "No fixed coordinates are supplied by the wiki; the NPC location varies."
+    },
+    "TTEMME_RD_RIFT_NPC": {
+      "name": "ttemme .rD",
+      "aliases": [
+        "ttemme .rD",
+        "Dr. Emmett"
+      ],
+      "island_id": "rift",
+      "island": "The Rift",
+      "location": "Mirrorverse",
+      "positions": [
+        {
+          "x": -293.5,
+          "y": 56,
+          "z": -87.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Dr._Emmett"
+    },
+    "TYASHOI_ALCHEMIST_NPC": {
+      "name": "Tyashoi Alchemist",
+      "aliases": [
+        "Tyashoi Alchemist"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Farm",
+      "positions": [
+        {
+          "x": 70.5,
+          "y": 71,
+          "z": -85.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Tyashoi_Alchemist"
+    },
+    "UDEL_NPC": {
+      "name": "Udel",
+      "aliases": [
+        "Udel"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Scarleton Bank",
+      "positions": [
+        {
+          "x": -78.5,
+          "y": 108,
+          "z": -787.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Udel"
+    },
+    "ULYN_NPC": {
+      "name": "Ulyn",
+      "aliases": [
+        "Ulyn"
+      ],
+      "island_id": "crimson_isle",
+      "island": "Crimson Isle",
+      "location": "Scarleton",
+      "positions": [
+        {
+          "x": -125.5,
+          "y": 99,
+          "z": -783.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Ulyn"
+    },
+    "VARGUL_NPC": {
+      "name": "Vargul the Unearthed",
+      "aliases": [
+        "Vargul",
+        "Vargul the Unearthed"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Ruins",
+      "positions": [
+        {
+          "x": -117.5,
+          "y": 68,
+          "z": 103.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Vargul_the_Unearthed"
+    },
+    "WALTER_NPC": {
+      "name": "Walter",
+      "aliases": [
+        "Walter"
+      ],
+      "island_id": "mining_2",
+      "island": "Deep Caverns",
+      "location": "Gunpowder Mines",
+      "positions": [
+        {
+          "x": 19,
+          "y": 156,
+          "z": -36
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Walter"
+    },
+    "WEAPONSMITH_NPC": {
+      "name": "Weaponsmith",
+      "aliases": [
+        "Weaponsmith"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Combat Settlement",
+      "positions": [
+        {
+          "x": -50.5,
+          "y": 69,
+          "z": -85.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Weaponsmith"
+    },
+    "WINDMILL_OPERATOR_NPC": {
+      "name": "Windmill Operator",
+      "aliases": [
+        "Windmill Operator"
+      ],
+      "island_id": "farming_1",
+      "island": "The Farming Islands",
+      "location": "Windmill",
+      "positions": [
+        {
+          "x": 102.5,
+          "y": 82,
+          "z": -282.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Windmill_Operator"
+    },
+    "WINONA_NPC": {
+      "name": "Winona",
+      "aliases": [
+        "Winona"
+      ],
+      "island_id": "dungeon",
+      "island": "Dungeon",
+      "location": "The Catacombs",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Winona",
+      "note": "No fixed coordinates are supplied by the wiki; the NPC location varies."
+    },
+    "WOOL_WEAVER_NPC": {
+      "name": "Wool Weaver",
+      "aliases": [
+        "Wool Weaver"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Builder\u0027s House",
+      "positions": [
+        {
+          "x": -17.5,
+          "y": 71,
+          "z": -57.5
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Wool_Weaver"
+    },
+    "ZODD_NPC": {
+      "name": "Zodd",
+      "aliases": [
+        "Zodd"
+      ],
+      "island_id": "dungeon",
+      "island": "Dungeon",
+      "location": "The Catacombs",
+      "positions": [
+        
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Zodd",
+      "note": "No fixed coordinates are supplied by the wiki; the NPC location varies."
+    },
+    "ZOG_NPC": {
+      "name": "Zog",
+      "aliases": [
+        "Zog"
+      ],
+      "island_id": "hub",
+      "island": "Hub",
+      "location": "Pet Care",
+      "positions": [
+        {
+          "x": 10,
+          "y": 69,
+          "z": -71
+        }
+      ],
+      "source": "https://hypixelskyblock.minecraft.wiki/w/Zog"
+    }
+  }
+}
